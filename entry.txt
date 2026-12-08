@@ -1,0 +1,1 @@
+Every variable is now data2 because it carries its value, its history, and its intent — the name is just the label on the data.
